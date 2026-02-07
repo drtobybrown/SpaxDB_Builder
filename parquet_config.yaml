@@ -1,0 +1,44 @@
+# Configuration for Parquet build from ngist pipeline products.
+# Maps share the same names and HDU formats across surveys.
+
+# Output directory for Parquet files (relative to script dir, or absolute)
+data_dir: data
+
+surveys:
+  mauve-muse:
+    products_dir: /arc/projects/mauve/toby_sandbox/products
+    run_id_suffix: _v0.7dev
+    galaxies:
+      - IC3392
+      - NGC4064
+      - NGC4192
+      - NGC4293
+      - NGC4298
+      - NGC4330
+      - NGC4383
+      - NGC4396
+      - NGC4419
+      - NGC4457
+      - NGC4501
+      - NGC4522
+      - NGC4694
+      - NGC4698
+
+  phangs-muse:
+    products_dir: /arc/projects/mauve/toby_sandbox/multiwavelength/phangs/phangs-muse/products
+    run_id_suffix: _phangs_v0.1
+    galaxies:
+      - IC5332
+      - NGC0628
+      - NGC1087
+      - NGC1300
+      - NGC1385
+      - NGC1433
+      - NGC2835
+      - NGC3351
+      - NGC3627
+      - NGC4303
+      - NGC5068
+      - NGC7496
+      # Excluded (AGN / Virgo overlap): NGC1365, NGC1512, NGC1566, NGC1672,
+      # NGC4254, NGC4321, NGC4535
